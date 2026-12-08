@@ -1,4 +1,4 @@
-import {renderMath} from './typeset.mjs';
+import {renderMath} from './typeset.mjs?v=20261208-2';
 import {C,add,sub,mul,abs,polar,roots,transform,mobius,pole,imageShape,format} from './math.mjs';
 
 const $=id=>document.getElementById(id), TAU=2*Math.PI, DEG=Math.PI/180;

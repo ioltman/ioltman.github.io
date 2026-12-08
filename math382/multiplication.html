@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Complex multiplication · MATH 382</title>
+<link rel="stylesheet" href="style.css"></head>
+<body data-demo="multiplication"><a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a href="index.html">Demonstrations</a><span>MATH 382</span></header>
+<main id="main"><div class="heading"><h1>Complex multiplication</h1><div class="math formula" id="formula">w = az</div></div>
+
+<div class="workspace"><section class="visual" aria-label="Complex plane"><div class="plane"><svg id="plot" viewBox="0 0 420 420" role="img" aria-label="Complex plane showing z, a, and their product az"></svg></div>
+<div class="legend"><span class="z">z</span><span class="a">a</span><span class="w">az</span></div><p class="hint">Drag z or a.</p></section>
+<aside class="controls" aria-label="Parameters">
+<fieldset><legend>z</legend><div class="pair"><label class="number">Real<input id="zx" type="number" min="-2" max="2" step=".1" value="1"></label><label class="number">Imaginary<input id="zy" type="number" min="-2" max="2" step=".1" value="1"></label></div></fieldset>
+<fieldset><legend>a</legend><label class="slider" for="radius"><span>Modulus</span><output id="radius-value">1.5</output><input id="radius" type="range" min="0" max="2" step=".01" value="1.5"></label><label class="slider" for="angle"><span>Argument</span><output id="angle-value">45°</output><input id="angle" type="range" min="-180" max="180" step="1" value="45"></label></fieldset>
+<dl class="readout"><div><dt>z</dt><dd id="z-out"></dd></div><div><dt>a</dt><dd id="a-out"></dd></div><div><dt>az</dt><dd id="w-out"></dd></div></dl>
+<div class="identities math"><div>|az| = |a| |z|</div><div>arg(az) ≡ arg(a) + arg(z) (mod 2π)</div></div>
+<button id="reset" type="button">Reset</button></aside></div>
+<noscript>Enable JavaScript to use the controls.</noscript></main>
+<script type="module" src="app.mjs"></script></body></html>

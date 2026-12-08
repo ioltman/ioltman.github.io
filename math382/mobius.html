@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Möbius transformations · MATH 382</title>
+<link rel="stylesheet" href="style.css"></head>
+<body data-demo="mobius"><a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a href="index.html">Demonstrations</a><span>MATH 382</span></header>
+<main id="main"><div class="heading"><h1>Möbius transformations</h1><div class="math formula" id="formula">w = (z − 1)/(z + 1)</div></div>
+
+<div class="mobius-workspace"><section class="visual" aria-label="Source and image">
+<div class="two-planes"><div><h2 class="math">z</h2><div class="plane"><svg id="source" viewBox="0 0 420 420" role="img" aria-label="Source plane with a draggable circle, its center, a marked point, and the pole"></svg></div></div>
+<div><h2 class="math">w</h2><div class="plane"><svg id="image" viewBox="0 0 420 420" role="img" aria-label="Image of the circle under the selected Möbius transformation"></svg></div></div></div>
+<p class="hint">Drag the center or move the marked point.</p>
+<dl class="mapped-readout"><div><dt>z</dt><dd id="z-out"></dd></div><div><dt>w</dt><dd id="w-out"></dd></div></dl>
+</section><aside class="controls" aria-label="Parameters">
+<label class="select-label" for="transform">Transformation</label><select id="transform"><option value="cayley">(z − 1)/(z + 1)</option><option value="reciprocal">1/z</option><option value="translation">z + 1</option><option value="disk">(z − a)/(1 − āz)</option></select>
+<fieldset id="disk-parameters" hidden><legend>a</legend><label class="slider" for="a-radius"><span>Modulus</span><output id="a-radius-value">0.5</output><input id="a-radius" type="range" min="0" max="0.9" step=".01" value="0.5"></label><label class="slider" for="a-angle"><span>Argument</span><output id="a-angle-value">0°</output><input id="a-angle" type="range" min="-180" max="180" step="1" value="0"></label></fieldset>
+<fieldset><legend>Circle</legend><div class="pair"><label class="number">Center: real<input id="cx" type="number" min="-2" max="2" step=".1" value="0.5"></label><label class="number">Center: imaginary<input id="cy" type="number" min="-2" max="2" step=".1" value="0.3"></label></div><label class="slider" for="radius"><span>Radius</span><output id="radius-value">0.8</output><input id="radius" type="range" min="0.1" max="2" step=".01" value="0.8"></label><label class="slider" for="angle"><span>Point angle</span><output id="angle-value">60°</output><input id="angle" type="range" min="-180" max="180" step="1" value="60"></label></fieldset>
+<dl class="readout"><div><dt>Pole</dt><dd id="pole-out"></dd></div><div><dt>Image</dt><dd id="shape-out"></dd></div></dl>
+<div class="buttons"><button id="through-pole" type="button">Through pole</button><button id="reset" type="button">Reset</button></div>
+</aside></div>
+<noscript>Enable JavaScript to use the controls.</noscript></main>
+<script type="module" src="app.mjs"></script></body></html>

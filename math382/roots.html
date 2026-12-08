@@ -1,17 +1,18 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><title>Roots · MATH 382</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
 <link rel="stylesheet" href="style.css"></head>
 <body data-demo="roots"><a class="skip" href="#main">Skip to content</a>
 <header class="bar"><a href="index.html">Demonstrations</a><span>MATH 382</span></header>
-<main id="main"><div class="heading"><h1>Roots</h1><div class="math formula" id="formula">z<sup>n</sup> = w</div></div>
+<main id="main"><div class="heading"><h1>Roots</h1><div class="math formula" id="formula" data-tex="z^n = w">z^n = w</div></div>
 
 <div class="workspace"><section class="visual" aria-label="Root configuration"><div class="plane"><svg id="plot" viewBox="0 0 420 420" role="img" aria-label="Roots of z to the power n equals w, on a circle"></svg></div>
 <p class="hint math" id="root-formula"></p></section>
 <aside class="controls" aria-label="Parameters">
-<label class="slider" for="n"><span>n</span><output id="n-value">3</output><input id="n" type="range" min="2" max="12" step="1" value="3"></label>
-<fieldset><legend>w</legend><label class="slider" for="radius"><span>Modulus</span><output id="radius-value">2</output><input id="radius" type="range" min="0" max="4" step=".01" value="2"></label><label class="slider" for="angle"><span>Argument</span><output id="angle-value">90°</output><input id="angle" type="range" min="-180" max="180" step="1" value="90"></label></fieldset>
-<dl class="readout"><div><dt>w</dt><dd id="w-out"></dd></div><div><dt>|z|</dt><dd id="mod-out"></dd></div></dl>
+<label class="slider" for="n"><span data-tex="n">n</span><output id="n-value">3</output><input id="n" type="range" min="2" max="12" step="1" value="3"></label>
+<fieldset><legend><span data-tex="w">w</span></legend><label class="slider" for="radius"><span>Modulus</span><output id="radius-value">2</output><input id="radius" type="range" min="0" max="4" step=".01" value="2"></label><label class="slider" for="angle"><span>Argument</span><output id="angle-value">90°</output><input id="angle" type="range" min="-180" max="180" step="1" value="90"></label></fieldset>
+<dl class="readout"><div><dt><span data-tex="w">w</span></dt><dd id="w-out"></dd></div><div><dt><span data-tex="\lvert z\rvert">\lvert z\rvert</span></dt><dd id="mod-out"></dd></div></dl>
 <p class="hint" id="multiplicity"></p>
 <ol class="root-list" id="root-list" aria-label="Roots"></ol>
 <button id="reset" type="button">Reset</button></aside></div>

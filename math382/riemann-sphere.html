@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Riemann sphere · MATH 382</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="style.css?v=20261229-2">
+<link rel="stylesheet" href="explore.css?v=20261229-2">
+</head>
+<body data-demo="sphere"><a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a href="index.html?v=20261229-2">Demonstrations</a><span>MATH 382</span></header>
+<main id="main">
+<div class="heading"><h1>Riemann sphere</h1><div class="math formula" id="formula"></div></div>
+<nav class="examples" aria-label="Sphere demonstrations">
+  <button data-mode="construction">Construction</button>
+  <button data-mode="infinity">Paths to infinity</button>
+  <button data-mode="pole">A pole at zero</button>
+</nav>
+<div class="sphere-grid">
+  <section class="visual" aria-label="Stereographic projection">
+    <div class="plane scene"><svg id="globe" viewBox="0 0 760 510" role="img" aria-label="Unit sphere, equatorial complex plane, and projection through the north pole"></svg></div>
+    <div class="sphere-key"><span>Plane point</span><span>Sphere point</span><span>Projection line</span></div>
+    <p class="hint" id="globe-tip"></p>
+  </section>
+  <aside class="controls" aria-label="Sphere controls">
+    <div id="construction">
+      <div class="steps" aria-label="Construction steps">
+        <button data-step="1">Plane</button><button data-step="2">Sphere</button><button data-step="3">Project</button>
+      </div>
+      <label class="slider" for="modulus"><span>Modulus <span data-tex="|z|"></span></span><output id="modulus-value"></output><input id="modulus" type="range" min="0" max="2.5" step=".01"></label>
+      <div class="buttons presets">
+        <button data-r="0" data-tex="z=0"></button><button data-r="1" data-tex="|z|=1"></button><button data-r="inf" data-tex="z=\infty"></button>
+      </div>
+    </div>
+    <div id="limit-motion" hidden>
+      <label for="route" class="select-label">Path</label>
+      <select id="route"><option value="ray">Straight ray</option><option value="spiral">Spiral</option></select>
+      <label class="slider" for="progress"><span id="travel-label">Approach infinity</span><output id="progress-value"></output><input type="range" id="progress" min="0" max="1" step=".001"></label>
+      <div class="buttons presets"><button id="go" class="primary">Play</button><button id="finish">Go to limit</button></div>
+    </div>
+    <label class="slider" for="direction"><span id="direction-label">Argument</span><output id="direction-value"></output><input type="range" id="direction" min="-180" max="180" step="1"></label>
+    <label class="slider" for="turn"><span>Rotate view</span><output id="turn-value"></output><input type="range" id="turn" min="-180" max="180" step="1"></label>
+    <label class="slider" for="tilt"><span>Elevation</span><output id="tilt-value"></output><input type="range" id="tilt" min="10" max="75" step="1"></label>
+    <button id="reset">Reset</button>
+    <div class="metric sphere-values" aria-live="off"><div id="plane-value"></div><div id="point-value"></div><div id="north-value"></div></div>
+  </aside>
+  <section class="explain">
+    <h2 id="sphere-question"></h2><p id="sphere-info"></p>
+    <details id="coordinates"><summary id="show-formula">Show the coordinates</summary>
+      <div id="sphere-math"></div><p id="sphere-proof"></p>
+    </details>
+  </section>
+</div>
+<noscript>Enable JavaScript to use the controls.</noscript>
+</main><script type="module" src="app.mjs?v=20261229-2"></script></body></html>

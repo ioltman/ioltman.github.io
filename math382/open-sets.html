@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Open sets · MATH 382</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="style.css?v=20261229-2">
+<link rel="stylesheet" href="explore.css?v=20261229-2">
+</head>
+<body data-demo="open-sets"><a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a href="index.html?v=20261229-2">Demonstrations</a><span>MATH 382</span></header>
+<main id="main">
+<div class="heading"><h1>Open sets</h1><div class="math formula" id="formula"></div></div>
+<div class="study">
+  <section class="visual" aria-label="Test disc in the complex plane">
+    <div class="plane"><svg id="plot" viewBox="0 0 420 420" role="img" aria-label="Drag the center of the test disc or its radius handle"></svg></div>
+    <div class="key"><span>Included edge</span><span>Excluded edge</span></div>
+    <p class="hint">Drag the center or the handle on the circle. Click anywhere to move the center.</p>
+  </section>
+  <aside class="controls" aria-label="Disc controls">
+    <label class="select-label" for="set">Choose a set</label>
+    <select id="set"><option value="open">Open square</option><option value="closed">Closed square</option><option value="mixed">Half-open square</option><option value="disc">Open unit disc</option><option value="pair">Two tangent open discs</option></select>
+    <div class="pair">
+      <label class="number"><span data-tex="x_0"></span><input type="number" step="0.01" id="x" aria-label="Real coordinate"></label>
+      <label class="number"><span data-tex="y_0"></span><input type="number" step="0.01" id="y" aria-label="Imaginary coordinate"></label>
+    </div>
+    <label class="slider" for="radius"><span>Radius <span data-tex="r"></span></span><output id="radius-value"></output><input id="radius" type="range" min="0.00001" max="1.5" step="any"></label>
+    <div class="buttons"><button id="fit">Largest radius</button><button id="edge">On boundary</button></div>
+    <dl class="readout" aria-live="polite">
+      <div><dt>Point</dt><dd id="location"></dd></div>
+      <div><dt data-tex="z_0\in U"></dt><dd id="inside"></dd></div>
+      <div><dt data-tex="D(z_0,r)\subseteq U"></dt><dd id="fits"></dd></div>
+    </dl>
+    <button id="reset">Reset</button>
+  </aside>
+  <section class="explain">
+    <h2 id="reason"></h2>
+    <div id="distance"></div>
+    <p id="why"></p>
+    <details><summary>Is the whole set open?</summary><p id="classification"></p></details>
+  </section>
+</div>
+<noscript>Enable JavaScript to use the controls.</noscript>
+</main><script type="module" src="app.mjs?v=20261229-2"></script></body></html>

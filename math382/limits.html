@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Limits · MATH 382</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="style.css?v=20261229-2">
+<link rel="stylesheet" href="explore.css?v=20261229-2">
+</head>
+<body data-demo="limits"><a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a href="index.html?v=20261229-2">Demonstrations</a><span>MATH 382</span></header>
+<main id="main">
+<div class="heading"><h1>Limits</h1><div class="math formula" id="formula"></div></div>
+<nav class="examples" aria-label="Limit examples">
+  <button data-kind="discs">Disc inclusion</button><button data-kind="poly">Polynomial paths</button><button data-kind="ratio">Two directions</button>
+  <button data-kind="curve">Lines and a parabola</button><button data-kind="sequence">Sequence</button>
+</nav>
+<section id="disc-lab" class="limit-grid lab">
+  <div class="visual">
+    <div class="two-planes">
+      <div>
+        <h2>Domain <span class="z" id="domain-label"></span></h2>
+        <div class="plane"><svg id="domain-disc" viewBox="0 0 420 420" role="img" aria-label="Punctured input disc and a draggable sample point"></svg></div>
+        <div class="plot-value" id="sample-input"></div>
+      </div>
+      <div>
+        <h2>Range <span class="w" id="range-label"></span></h2>
+        <div class="plane"><svg id="range-disc" viewBox="0 0 420 420" role="img" aria-label="Image of the input disc compared with the target disc"></svg></div>
+        <div class="plot-value" id="sample-output"></div>
+      </div>
+    </div>
+    <div class="swatches"><span>Image</span><span>Target disc</span><span>Outside target</span></div>
+    <p class="hint">Drag the point in the domain to follow its image. Hollow centers and dashed boundaries are excluded.</p>
+  </div>
+  <aside class="controls" aria-label="Disc inclusion controls">
+    <label class="select-label" for="disc-example">Example</label>
+    <select id="disc-example"><option value="poly">Polynomial at two</option><option value="square">Squaring at zero</option><option value="ratio">Two directions at zero</option></select>
+    <label for="eps" class="slider"><span class="w">Target radius <span data-tex="\epsilon"></span></span><output id="eps-value"></output><input type="range" id="eps" min=".01" step=".01"></label>
+    <label for="delta" class="slider"><span class="z">Input radius <span data-tex="\delta"></span></span><output id="delta-value"></output><input type="range" id="delta" min=".001" step="any" max="1.2"></label>
+    <div class="buttons"><button class="primary" id="fit-disc">Fit exactly</button><button id="reset-discs">Reset</button></div>
+    <label class="zoom-label"><input type="checkbox" id="zoom-discs"> Zoom to discs</label>
+    <div class="metric" role="status">
+      <strong id="verdict"></strong><div id="comparison"></div>
+      <p id="disc-note"></p>
+    </div>
+    <button id="witness">Show counterexample</button>
+  </aside>
+  <section class="explain">
+    <h2>Does the entire image fit?</h2>
+    <div id="inclusion"></div>
+    <p id="disc-challenge"></p>
+    <details id="disc-proof"><summary>Show the reasoning</summary>
+      <div id="bound"></div><p id="disc-answer"></p>
+    </details>
+  </section>
+</section>
+<div id="paths-lab" class="limit-grid" hidden>
+  <section class="visual" aria-label="Limits in the complex plane">
+    <div class="two-planes" id="plots">
+      <div><h2 id="source-title"></h2><div class="plane"><svg id="source" viewBox="0 0 420 420" role="img" aria-label="Input and approach path"></svg></div>
+        <div class="plot-value z" id="z-out"></div></div>
+      <div id="image-panel"><h2 data-tex="f(z)"></h2><div class="plane"><svg id="image" viewBox="0 0 420 420" role="img" aria-label="Corresponding output values"></svg></div>
+        <div class="plot-value w" id="w-out"></div></div>
+    </div>
+    <p id="plot-tip" class="hint"></p>
+  </section>
+  <aside class="controls" aria-label="Approach controls">
+    <div id="paths">
+      <span class="select-label">Approach along</span>
+      <div class="buttons" id="choices">
+        <button data-path="real">Real axis</button><button data-path="imag">Vertical</button>
+        <button data-path="diagonal">Diagonal</button><button data-path="curve" data-tex="y=x^2" aria-label="Parabola"></button>
+      </div>
+      <label class="slider" for="angle"><span>Direction</span><output id="angle-value"></output><input id="angle" type="range" min="-180" max="180" step="1"></label>
+      <label class="slider" for="t"><span>Parameter <span data-tex="t"></span></span><output id="t-value"></output><input id="t" type="range" min="0.001" max="1" step="0.001"></label>
+    </div>
+    <label class="slider" for="n" id="index-control"><span>Term <span data-tex="n"></span></span><output id="n-value"></output><input id="n" type="range" min="1" max="24" step="1"></label>
+    <label class="slider" for="epsilon" id="epsilon-control"><span>Tolerance <span data-tex="\epsilon"></span></span><output id="epsilon-value"></output><input id="epsilon" type="range" min="0.01" max="1" step="0.01"></label>
+    <div class="buttons"><button id="advance" class="primary">Approach</button><button id="reset">Reset</button></div>
+    <div class="metric" id="measure"></div>
+    <p id="result" role="status"></p>
+  </aside>
+  <section class="explain"><h2 id="question"></h2>
+    <p id="challenge"></p>
+    <details id="reveal"><summary>Show the reasoning</summary>
+      <div id="derivation"></div><p id="answer"></p>
+    </details>
+  </section>
+</div>
+<noscript>Enable JavaScript to use the controls.</noscript>
+</main><script type="module" src="app.mjs?v=20261229-2"></script></body></html>
